@@ -1,0 +1,29 @@
+GET http://localhost:5271/games
+
+###
+GET http://localhost:5271/game/11
+
+###
+POST http://localhost:5271/games
+Content-Type: application/json
+ 
+{
+    "name":"super mario",
+    "genre":"desktop",
+    "price":2000,
+    "releaseDate":"2002-01-01" 
+}
+
+###
+PUT http://localhost:5271/games/1
+Content-Type: application/json
+
+{
+    "name":"spider mario",
+    "genre":"deutuchland",
+    "price":32230,
+    "releaseDate":"2002-01-01"
+}
+
+###
+DELETE http://localhost:5271/games/11
